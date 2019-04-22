@@ -14,6 +14,6 @@ DNA assembly using _SOAPdenovo_. Success with -127mer and modified Configuration
 **Apr 22 - 2019 / home**
 DNA assembly using _SOAPdenovo_. Modified Configuration file w/o "rd_len_cutoff = 100".
 
-Submitted batch job 8589415.
+Submitted batch job 8589627.
 
 SOAPdenovo-127mer all -s /home/igobazov/IB_paper_2/wgs_sel3/wgs_assembly_2/sdn2_script.sh -K 49 -R -o /home/igobazov/IB_paper_2/wgs_sel3/wgs_assembly_2/
