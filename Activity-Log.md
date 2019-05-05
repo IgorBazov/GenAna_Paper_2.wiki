@@ -17,3 +17,18 @@ DNA assembly using _SOAPdenovo_. Modified Configuration file w/o "rd_len_cutoff 
 Submitted batch job 8589627.
 
 SOAPdenovo-127mer all -s /home/igobazov/IB_paper_2/wgs_sel3/wgs_assembly_2/sdn2_script.sh -K 49 -R -o /home/igobazov/IB_paper_2/wgs_sel3/wgs_assembly_2/
+
+error - "no LIB in config file"
+
+**Apr 24 - 2019 / Lab 5**
+2nd try for DNA assembly using _SOAPdenovo_ w/o "rd_len_cutoff = 100". Assembly is stored in wgs_assembly_2.
+Started comparing 1st assembly against published scaff3.fasta using MUMmmer.
+
+**Apr 25 - 2019 / Lab 6**
+Compared 1st assembly against published scaff3.fasta using MUMmmer.
+Error - "could not parse the file".
+
+**May 2 - 2019 / Lab 7**
+Continue with MUMmmer. Use Quast or another scaffold file for comparison.
+Use MUMmer online.
+A picture is produced, but need to use GapCloser first.
