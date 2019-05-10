@@ -32,3 +32,11 @@ Error - "could not parse the file".
 Continue with MUMmmer. Use Quast or another scaffold file for comparison.
 Use MUMmer online.
 A picture is produced, but need to use GapCloser first.
+
+**May 7 - 2019 / Lab 8**
+Proper organization of folders.
+Started GapCloser but because it takes too long have to re-run from batch script.
+
+**May 10 - 2019 / home**
+Started GapCloser from batch script  using wgs_assembly (1st assembly).
+
