@@ -39,4 +39,5 @@ Started GapCloser but because it takes too long have to re-run from batch script
 
 **May 10 - 2019 / home**
 Started GapCloser from batch script  using wgs_assembly (1st assembly).
+Submitted batch job 8726069.
 
