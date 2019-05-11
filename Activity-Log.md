@@ -41,3 +41,12 @@ Started GapCloser but because it takes too long have to re-run from batch script
 Started GapCloser from batch script  using wgs_assembly (1st assembly).
 Submitted batch job 8726069.
 
+**May 11 - 2019 / home**
+Transcriptome assembly with Trinity.
+Paired reads
+Submitted batch job 8730848
+Single reads
+Submitted batch job 8730859
+
+
+
