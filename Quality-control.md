@@ -10,6 +10,11 @@ Additionally, two FASTQ files (R1-unpaired and R2-unpaired) contain reads where 
 - How many reads have been discarded after trimming?
 sel3_SRR1719266.1: 19828 discarded in sel3_SRR1719266.1FP and 167803 in sel3_SRR1719266.1FU. In total 178065 of 182848 (97.4%) are retained.
 sel3_SRR1719266.2: 19828 discarded in sel3_SRR1719266.2FP and 180610 in sel3_SRR1719266.2FU. In total 165258 of 182848 (90.4%) are retained.
+
+//Figure 1. Per base quality graph before trimming for raw RNA-seq data (sel3_SRR1719266.2.fastq.gz)
+
+//Figure 2. Per base quality graph after trimming for RNA-seq data (sel3_SRR1719266.2FP.fastq.gz)
+
 - How is the quality of your data after trimming?
 Quite good, except for warnings from Sequence Duplication Levels, Kmer Content.
 U-files look a bit worse in Per base sequence quality, Per tile sequence quality, Per base sequence content.
