@@ -43,10 +43,10 @@ Submitted batch job 8726069.
 
 **May 11 - 2019 / home**
 Transcriptome assembly with Trinity.
-Paired reads
-Submitted batch job 8730848
-Single reads
-Submitted batch job 8730859
+Paired reads - 
+Submitted batch job 8730848.
+Single reads - 
+Submitted batch job 8730859.
 
 
 
