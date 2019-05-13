@@ -65,5 +65,6 @@ Submitted batch job 8730948.
 
 **May 13 - 2019 / Lab 9**
 Finished with GapCloser and NUCmer/MUMmer. A figure of scaffold quality is produced.
+
 Started Transcriptome assembly with Trinity.
 
