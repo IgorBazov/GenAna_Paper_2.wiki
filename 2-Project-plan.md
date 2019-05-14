@@ -5,8 +5,8 @@
 | RNAseq trimming  | Trimmomatic  | W14  | Done  | -  |
 | Genome assembly  | SOAPdenovo  | W15  | Done  | 2 variants  |
 | Assembly evaluation  | NUCmer, MUMmer  | W17-18| Failed  |do GapCloser first |,
-| Close gaps  | GapCloser (SOAPdenovo)  | W19| Submitted  |- |
-| Transcriptome assembly | Trinity  | W19| Submitted  |- |
+| Close gaps  | GapCloser (SOAPdenovo)  | W19| Done  |- |
+| Transcriptome assembly | Trinity  | W20| Done  |- |
 | Annotation | Maker2  | W| -  |- |
 | Aligner | BWA, Tophat  | W| -  |- |
 | Differential expression| HTseq  | W| -  |- |
