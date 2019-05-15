@@ -25,8 +25,8 @@ _the assembly (N50, number of ORFs, completeness, total size, longest contig ...
 
 N50 is often used as a standard metric to evaluate an assembly, however, N50 is not a measure of correctness. Comparing the output from different assemblers is recommended (_Dominguez Del Angel V, Hjerde E, Sterck L, et al. F1000Res. 2018;7:ELIXIR-148. Published 2018 Feb 5. doi:10.12688/f1000research.13598.1_). I guess all measures are useful for assessment in a sense, taken in account the aim of the study. For example, if the aim is to investigate protein coding genes, then the assembly with the highest percentage of complete genes could be more useful.
 
-- How does your assembly compare with the reference assembly? What can have
-caused the differences?
+_How does your assembly compare with the reference assembly? What can have_
+_caused the differences?_
 
 My assembly was compared to reference sel3_NW_015504249.fna.
 
