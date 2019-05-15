@@ -28,7 +28,7 @@ N50 is often used as a standard metric to evaluate an assembly, however, N50 is 
 - How does your assembly compare with the reference assembly? What can have
 caused the differences?
 
-My assembly was compared to sel3_NW_015504249.fna.
+My assembly was compared to reference sel3_NW_015504249.fna.
 
 ![fqc](https://raw.githubusercontent.com/IgorBazov/GenAna_Paper_2/master/images/soap_sel3_wgs_GapCloser.png)
 
