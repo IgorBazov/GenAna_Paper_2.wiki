@@ -1,4 +1,4 @@
-The **Main Aim** of this project is to learn the techniques and approaches for genome/epigenome analysis by re-analyzing the data obtained by Eckalbar et. al and comparing the results.
+The **Main Aim** of this project is to learn the techniques and approaches for genome/epigenome analysis by re-analyzing the data obtained by _Eckalbar et. al_ and comparing the results.
 
 The **Hypothesis:**
 
