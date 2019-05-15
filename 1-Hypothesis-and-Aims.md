@@ -1,5 +1,16 @@
-To characterize the genetic differences that underlie divergence in bat forelimb and hindlimb development, a comprehensive, genome-wide strategy was used.
+The **Main Aim** of this project is to learn the techniques and approaches for genome/epigenome analysis by re-analyzing the data obtained by Eckalbar et. al and comparing the results.
 
-To decipher the molecular events that underlie bat wing development, a genome for Miniopterus natalensis was generated and RNA-seq and ChIP-seq (H3K27ac and H3K27me3) analyses were performed on its developing forelimb and hindlimb autopods. 
+The **Hypothesis:**
 
-Three sequential embryonic stages with clear morphological differences for well-characterized stage-by-stage morphological comparison between developing bat and mouse limbs were used.
+Changes in regulatory elements, various genes and signaling pathways may combine to collectively shape such radical morphological adaptation as a bat wing.
+
+To decipher the molecular events that underlie bat wing development a comprehensive, genome-wide strategy was used with  _Specific Aims_: 
+
+- Generate a **_de novo_ whole-genome assembly** for the vesper bat (_Miniopterus natalensis_).
+
+- Perform **RNA-seq** analyses on developing forelimb and hindlimb autopods at sequential embryonic stages (CS15, CS16, CS17*) to identify gene expression differences in bat limb development.
+
+- Perform **ChIP-seq** analyses for activatory histone marks H3K27ac and repressive H3K27me3 on autopods from CS15, CS16 and CS17 forelimbs and hindlimbs to identify putative regulatory regions.
+
+(* Developing forelimb starts to diverge from the hindlimb at CS15 and CS16, and clear morphological differences are evident at CS17).
+
