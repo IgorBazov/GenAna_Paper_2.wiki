@@ -30,7 +30,7 @@ caused the differences?
 
 My assembly was compared to sel3_NW_015504249.fna.
 
-
+![fqc](https://raw.githubusercontent.com/IgorBazov/GenAna_Paper_2/master/images/soap_sel3_wgs_GapCloser.png)
 
 - Why do you think your assembly is better/worse than the public one?
 
