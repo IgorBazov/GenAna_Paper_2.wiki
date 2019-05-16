@@ -1,4 +1,4 @@
-**Trinity ** assembles transcript sequences from Illumina RNA-Seq data (paired and single reads).
+**Trinity** assembles transcript sequences from Illumina RNA-Seq data (paired and single reads).
 
 'Trinity.fasta' output file contains transcripts grouped into clusters based on shared sequence content.
 Such a transcript cluster is very loosely referred to as a 'gene'. This information is encoded in the Trinity fasta accession. An example Fasta entry for the 1st transcript is:
