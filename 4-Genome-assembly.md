@@ -32,5 +32,7 @@ My assembly was compared to reference sel3_NW_015504249.fna.
 
 ![fqc](https://raw.githubusercontent.com/IgorBazov/GenAna_Paper_2/master/images/soap_sel3_wgs_GapCloser.png)
 
-- Why do you think your assembly is better/worse than the public one?
+_Why do you think your assembly is better/worse than the public one?_
+
+From this comparison it is obvious that my assembly is fragmented, has gaps and inversions. It is therefore of a worse quality and I will continue with NW_015504249 for further analyses.
 
