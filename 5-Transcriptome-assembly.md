@@ -3,7 +3,7 @@
 'Trinity.fasta' output file contains transcripts grouped into clusters based on shared sequence content.
 Such a transcript cluster is very loosely referred to as a 'gene'. This information is encoded in the Trinity fasta accession. An example Fasta entry for the 1st transcript is:
 
-> >TRINITY_DN66_c0_g1_i4 len=234 path=[0:0-110 1:111-150 7:151-166 9:167-167 10:168-174 11:175-233]
+>TRINITY_DN66_c0_g1_i4 len=234 path=[0:0-110 1:111-150 7:151-166 9:167-167 10:168-174 11:175-233]
 CTGTCTTGTTCCTGTTTTTAATGGAAATGGTTTTAGTTTTTGCCCATTGAGTATGATGTTGGCTGTAGGTCTGTGATATTTGGCCTTTATTATGTTGAGGTATGATCCCTCCATTC                                 CCACTTTGCTGCGAGTTTTTATCAAAAATAGGTGCTGGATTTTGTTGAATGCTTTTTCTACATCTATTGATACGATCATGTGACTTTGGTCTTCCAGTTTGTTTATGTGATGTACC                                 AC
 
 The accession encodes the Trinity 'gene' and 'isoform' information. In this example, the accession 'TRINITY_DN66_c0_g1_i4' indicates Trinity read cluster 'TRINITY_DN66_c0', gene 'g1', and isoform 'i4'.
