@@ -5,6 +5,8 @@ prokaryotic genomes.
 
 The M. natalensis genome was annotated using the Maker2 pipeline. Repetitive regions were soft-masked using RepeatMasker. A transcriptome assembly was used to annotate genes. Ab initio gene prediction was performed by SNAP, which was trained on the earlier annotation, and AUGUSTUS, which was run using human optimization. A detailed descrpition is given in XXX.txt.
 
+107 protein sequences were retrieved.
+
 **2 Functional annotation**
 
 **EggNOGmapper** is a tool for fast functional annotation of already predicted sequences (works both for genes and proteins) using precomputed eggNOG-based orthology entries.
