@@ -9,7 +9,7 @@ The M. natalensis genome was annotated using the Maker2 pipeline. Repetitive reg
 
 **2 Functional annotation**
 
-**EggNOGmapper** is a tool for fast functional annotation of already predicted sequences (works both for genes and proteins) using precomputed eggNOG-based orthology entries.
+**EggNOGmapper** is a tool for fast functional annotation of already predicted sequences (works both for genes and proteins) using precomputed eggNOG-based orthology entries. maNOG database was used.
 
 
 _- What types of features are detected by the software? Which ones are more reliable_
