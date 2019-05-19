@@ -7,7 +7,7 @@
 | Assembly evaluation  | NUCmer, MUMmer  | W17-18| Done  |do GapCloser first |,
 | Close gaps  | GapCloser (SOAPdenovo)  | W19| Done  |- |
 | Transcriptome assembly | Trinity  | W20| Done  |- |
-| Annotation | Maker2  | W20 | Started  |- |
+| Annotation | Maker2  | W20 | Done |- |
 | Aligner | BWA, Tophat  | W| -  |- |
 | Differential expression| HTseq  | W| -  |- |
 
