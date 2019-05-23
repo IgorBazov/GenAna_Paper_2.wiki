@@ -1,1 +1,1 @@
-Htseq
+Used Htseq for counting reads by developmental stage and DESeq2 for differential expression.
