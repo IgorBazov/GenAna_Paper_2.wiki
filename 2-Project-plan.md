@@ -8,6 +8,6 @@
 | Close gaps  | GapCloser (SOAPdenovo)  | W19| Done  |- |
 | Transcriptome assembly | Trinity  | W20| Done  |- |
 | Annotation | Maker2, eggNOG mapper  | W20 | Done |- |
-| Aligner | BWA, Tophat  | W| -  |- |
-| Differential expression| HTseq  | W| -  |- |
+| Aligner | Tophat  | W21| Done  |- |
+| Differential expression| HTseq  | W21| -  |- |
 
