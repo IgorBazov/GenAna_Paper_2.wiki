@@ -9,5 +9,5 @@
 | Transcriptome assembly | Trinity  | W20| Done  |- |
 | Annotation | Maker2, eggNOG mapper  | W20 | Done |- |
 | Aligner | Tophat  | W21| Done  |- |
-| Differential expression| HTseq, DESeq2  | W21| -  |- |
+| Differential expression| HTseq, DESeq2  | W21| Done  |- |
 
