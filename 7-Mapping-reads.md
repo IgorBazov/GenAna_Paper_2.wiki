@@ -67,7 +67,7 @@ Reads:
             of these:      7884 ( 1.0%) have multiple alignments (0 have >20)
 54.1% overall read mapping rate.
 
-cs17 hind
+**cs17 hind**
 
 Reads:
           Input     :   1352643
