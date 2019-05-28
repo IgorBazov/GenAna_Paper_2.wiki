@@ -27,6 +27,54 @@ reads info
 _- What percentage of your reads map back to your contigs? Why do you think that_
 _is?_
 
+**cs15 fore**
+
+Reads:
+          Input     :   1572992
+           Mapped   :    801066 (50.9% of input)
+            of these:      9250 ( 1.2%) have multiple alignments (0 have >20)
+50.9% overall read mapping rate.
+
+**cs15 hind**
+
+Reads:
+          Input     :   1794183
+           Mapped   :    776096 (43.3% of input)
+            of these:     11677 ( 1.5%) have multiple alignments (0 have >20)
+43.3% overall read mapping rate.
+
+**cs16 fore**
+
+Reads:
+          Input     :   2208209
+           Mapped   :   1203977 (54.5% of input)
+            of these:     13479 ( 1.1%) have multiple alignments (0 have >20)
+54.5% overall read mapping rate.
+
+**cs16 hind**
+
+Reads:
+          Input     :   1974749
+           Mapped   :    935202 (47.4% of input)
+            of these:     13380 ( 1.4%) have multiple alignments (0 have >20)
+47.4% overall read mapping rate.
+
+**cs17 fore**
+
+Reads:
+          Input     :   1482840
+           Mapped   :    802846 (54.1% of input)
+            of these:      7884 ( 1.0%) have multiple alignments (0 have >20)
+54.1% overall read mapping rate.
+
+cs17 hind
+
+Reads:
+          Input     :   1352643
+           Mapped   :    664096 (49.1% of input)
+            of these:      9484 ( 1.4%) have multiple alignments (0 have >20)
+49.1% overall read mapping rate.
+
 _- What potential issues can cause mRNA reads not to map properly to gene in the_
 _chromosome? Do you expect this to differ between prokaryotic and eukaryotic_
 _projects?_
