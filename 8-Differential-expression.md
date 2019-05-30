@@ -8,3 +8,4 @@ For 85% of genes expression levels above 0 were detected in tissue and dev. stag
 
 Differential expression was found for three genes exceeding p adj value < 0.05. All genes were expressed at lower level in forelimb compared to hinflimb.
 
+![fqc](https://raw.githubusercontent.com/IgorBazov/GenAna_Paper_2/master/images/f1_noscale.jpg)
