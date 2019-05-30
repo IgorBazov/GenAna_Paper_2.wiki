@@ -1,1 +1,1 @@
-Used Htseq for counting reads by developmental stage and DESeq2 for differential expression.
+Used **HTSeq** for counting reads by developmental stage (_https://htseq.readthedocs.io/en/release_0.11.1/_) and **DESeq2** Bioconductor package for differential expression analysis based on the negative binomial distribution (_https://bioconductor.org/packages/release/bioc/html/DESeq2.html_).
