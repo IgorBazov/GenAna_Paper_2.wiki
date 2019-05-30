@@ -78,19 +78,6 @@ Reads:
 
 Output _accepted_hits.bam_ (a list of read alignments) was used for further analysis.
 
-///
-
-_- What potential issues can cause mRNA reads not to map properly to gene in the_
-_chromosome? Do you expect this to differ between prokaryotic and eukaryotic_
-_projects?_
-
-_- What percentage of reads map to genes?_
-
-_- How many reads do not map to genes? What does that mean? How does that_
-_relate to the type of sequencing data you are mapping?_
-
-_- What do you interpret from your reads coverage differences across the genome?_
-
 _- Do you see big differences between replicates?_
 
 Unfortunately, biological replicates were pooled.
