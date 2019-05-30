@@ -10,14 +10,9 @@ The accession encodes the Trinity 'gene' and 'isoform' information. In this exam
 
 The Path information stored in the header ("path=[0:0-110 1:111-150 7:151-166 9:167-167 10:168-174 11:175-233]") indicates the path traversed in the Trinity compacted de Bruijn graph to construct that transcript. Thus, node '0' corresponds to sequence range 0-110 of the transcript, and so on (Source: https://github.com/trinityrnaseq/trinityrnaseq/wiki).
 
-_- What information can you get from the plots and reports given by the assembler (if_
-_you get any)?_
-
-_- What intermediate steps generate informative output about the assembly?_
-
 _- How many contigs do you expect? How many do you obtain?_
 
-12 521 in paired reads and 957 in single reads.
+12 521 in paired reads and 957 in single reads. Combined later for Genome annotation.
 
 _- What is the difference between a ‘contig’ and a ‘unitig’?_
 
