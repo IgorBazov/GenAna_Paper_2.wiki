@@ -28,9 +28,9 @@ N50 is often used as a standard metric to evaluate an assembly, however, N50 is 
 _How does your assembly compare with the reference assembly? What can have_
 _caused the differences?_
 
-My assembly was compared to reference sel3_NW_015504249.fna.
-
 ![fqc](https://raw.githubusercontent.com/IgorBazov/GenAna_Paper_2/master/images/soap_sel3_wgs_GapCloser.png)
+
+Figure 3. Scatterplot comparing the SOAPdenovo-GapCloser assembly with the reference assebmly sel3_NW_015504249.fna.
 
 _Why do you think your assembly is better/worse than the public one?_
 
