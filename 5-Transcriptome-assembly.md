@@ -21,7 +21,11 @@ _- How many contigs do you expect? How many do you obtain?_
 
 _- What is the difference between a ‘contig’ and a ‘unitig’?_
 
+A contig consists of a set of reads, a layout that includes all the reads and leaves no gaps, a multiple sequence alignment of the reads, and a consensus sequence. A unitig is a high-confidence contig. Maximal unitigs should contain either unique sequence up to repeat boundaries, with less than a read-length of repeat on each end, or nearly the full extent of a genomic repeat.
+
 _- What is the difference between a ‘contig’ and a ‘scaffold’?_
+
+Scaffolds consist of overlapping contigs separated by gaps of known length.
 
 _- What are the kmers? What kmer(s) should you use? What are the problems and_
 _benefits of choosing a small kmer? And a big kmer?_
