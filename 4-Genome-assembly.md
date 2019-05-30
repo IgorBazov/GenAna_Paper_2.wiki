@@ -30,7 +30,7 @@ _caused the differences?_
 
 ![fqc](https://raw.githubusercontent.com/IgorBazov/GenAna_Paper_2/master/images/soap_sel3_wgs_GapCloser.png)
 
-Figure 3. Scatterplot comparing the SOAPdenovo-GapCloser assembly with the reference assebmly sel3_NW_015504249.fna.
+**Figure 3.** Scatterplot comparing the SOAPdenovo-GapCloser assembly with the reference assebmly sel3_NW_015504249.fna.
 
 _Why do you think your assembly is better/worse than the public one?_
 
