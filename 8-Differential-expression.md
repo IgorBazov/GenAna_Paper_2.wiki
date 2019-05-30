@@ -1,1 +1,10 @@
-Used **HTSeq** for counting reads by developmental stage (_https://htseq.readthedocs.io/en/release_0.11.1/_) and **DESeq2** Bioconductor package for differential expression analysis based on the negative binomial distribution (_https://bioconductor.org/packages/release/bioc/html/DESeq2.html_).
+Gene expression levels between forelimb and hindlimb were compared to identify genes that might underlie the bat wing development.
+
+**HTSeq** was used for counting reads by developmental stage (_https://htseq.readthedocs.io/en/release_0.11.1/_) and **DESeq2** Bioconductor package for differential expression analysis based on the negative binomial distribution (_https://bioconductor.org/packages/release/bioc/html/DESeq2.html_).
+
+TopHat output is a BAM file which is a the binary version of a SAM file, a tab-delimited text file that contains sequence alignment data.
+
+For 85% of genes expression levels above 0 were detected in tissue and dev. stages under study.
+
+Differential expression was found for three genes exceeding p adj value < 0.05. All genes were expressed at lower level in forelimb compared to hinflimb.
+
