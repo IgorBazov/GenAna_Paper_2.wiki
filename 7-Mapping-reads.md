@@ -1,6 +1,6 @@
-TopHat is a fast splice junction mapper for RNA-Seq reads. It aligns RNA-Seq reads to mammalian-sized genomes using the ultra high-throughput short read aligner Bowtie, and then analyzes the mapping results to identify splice junctions between exons (_https://ccb.jhu.edu/software/tophat/index.shtml_).
+**TopHat **is a fast splice junction mapper for RNA-Seq reads. It aligns RNA-Seq reads to mammalian-sized genomes using the ultra high-throughput short read aligner Bowtie, and then analyzes the mapping results to identify splice junctions between exons (_https://ccb.jhu.edu/software/tophat/index.shtml_).
 
-Reads info
+Reads info:
 
 | Run	| dev_stage |	isolate |	tissue	|
 |-------|-----------|----------|---------|
@@ -75,6 +75,10 @@ Reads:
            Mapped   :    664096 (49.1% of input)
             of these:      9484 ( 1.4%) have multiple alignments (0 have >20)
 49.1% overall read mapping rate.
+
+Output _accepted_hits.bam_ (a list of read alignments) was used for further analysis.
+
+///
 
 _- What potential issues can cause mRNA reads not to map properly to gene in the_
 _chromosome? Do you expect this to differ between prokaryotic and eukaryotic_
