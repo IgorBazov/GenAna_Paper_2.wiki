@@ -16,7 +16,7 @@ Differentially expressed genes
 
 | Gene | log2 fold |	p adj |
 |-------|-----------|----------|
-|Pitx1|	-6.1|	0.0004|	
+|_Pitx1_|	-6.1|	0.0004|	
 |augustus_gene.15.0 |	-5.5	|0.003|	
 |snap_gene.13.7|	-3.3|	0.007|
 
