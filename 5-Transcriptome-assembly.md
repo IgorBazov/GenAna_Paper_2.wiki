@@ -17,7 +17,7 @@ _- What intermediate steps generate informative output about the assembly?_
 
 _- How many contigs do you expect? How many do you obtain?_
 
-12 521
+12 521 in paired reads and 957 in single reads.
 
 _- What is the difference between a ‘contig’ and a ‘unitig’?_
 
@@ -30,10 +30,9 @@ Scaffolds consist of overlapping contigs separated by gaps of known length.
 _- What are the kmers? What kmer(s) should you use? What are the problems and_
 _benefits of choosing a small kmer? And a big kmer?_
 
-_- Some assemblers can include a read-correction step before doing the assembly._
-_What is this step doing?_
-
-_- How different do different assemblers perform for the same data?_
+k-mer are all the possible substrings of length k that are contained in a string. In sequence assembly, k-mers are typically used during the construction of De Bruijn graphs. A lower k-mer size will decrease the amount of edges stored in the graph and will increase the chance for all the k-mers to overlap. Smaller k-mers also have the problem of not being able to resolve areas in the DNA where repeats occur. Larger sized k-mers will increase the amount of edges in the graph and the number of vertices will decrease. This can lead to disjoints in the reads and to a higher amount of smaller contigs. Larger k-mer sizes help the problem of small repeat regions.
 
 _- Can you see any other letter appart from AGTC in your assembly? If so, what are_
 _those?_
+
+Not seen.
