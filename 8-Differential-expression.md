@@ -20,6 +20,10 @@ Differentially expressed genes
 |augustus_gene.15.0 |	-5.5	|0.003|	
 |snap_gene.13.7|	-3.3|	0.007|
 
+![fqc](https://raw.githubusercontent.com/IgorBazov/GenAna_Paper_2/master/images/f2_hm_20_50.png)
+
+**Figure 5**. Gene-wise and tissue-wise hierarchical clustering heatmap of 30 selected genes incl. three differentially expressed genes.
+
 The _Pitx1 _gene is most significantly downregulated in the forelimb and is replicated as compared to the original paper: 
 …the genes differentially expressed in forelimb and hindlimb involved in DNA binding and transcriptional regulation included Hoxd10, Hoxd11, Meis2, **Pitx1**, Tbx4 and Tbx5 … (_Eckalbar et al., Nat Genet 2016_).
 
