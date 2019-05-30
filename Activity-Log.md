@@ -85,3 +85,20 @@ Finished Transcriptome assembly with Trinity (paired and single reads).
 
 Genome annotation with Maker2 using combined files Trinity (paired and single reads).
 Finished two rounds with SNAP gene predictor.
+
+**May 17 - 2019 / Lab 11**
+
+Finished genome annotation with Maker2 with SNAP and Augustus gene predictors.
+Functional annotation with EggNOGmapper.
+
+**May 23 - 2019 / Lab 12**
+
+Mapping both paired and single reads using Bowtie and TopHat.
+Three biological replicates pooled, tissue and developmental stages divided (6 runs total).
+
+Counting reads using HTSeq.
+
+**May 24 - 2019 / Lab 13**
+
+Differential expression using DESeq2.
+Making images for report.
