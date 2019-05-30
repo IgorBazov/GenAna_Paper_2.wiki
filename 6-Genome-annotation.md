@@ -8,14 +8,16 @@ The _M. natalensis_ genome was annotated using the Maker2 pipeline. Repetitive r
 Maker2 output (selected files):
 
 *.gff contains all annotations and evidence alignments in GFF3 format.
+
 *.transcripts.fasta contains the transcript sequences.
+
 *.proteins.fasta contains the protein sequences.
 
 107 protein sequences were retrieved.
 
 **2 Functional annotation**
 
-**EggNOGmapper** is a tool for fast functional annotation of already predicted sequences (works both for genes and proteins) using precomputed eggNOG-based orthology entries. Mammalian (maNOG) database was used. Annotation file is available _here_.
+**EggNOGmapper** is a tool for fast functional annotation of already predicted sequences (works both for genes and proteins) using precomputed eggNOG-based orthology entries. Mammalian (maNOG) database was used. Annotation file is available [here](https://github.com/IgorBazov/GenAna_Paper_2/blob/master/code/NW_015504249%252E1.maker.proteins.fasta.emapper.annotations).
 
 _- What types of features are detected by the software? Which ones are more reliable_
 _a priori?_
