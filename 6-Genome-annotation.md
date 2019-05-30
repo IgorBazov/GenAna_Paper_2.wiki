@@ -15,7 +15,7 @@ Maker2 output (selected files):
 
 **2 Functional annotation**
 
-**EggNOGmapper** is a tool for fast functional annotation of already predicted sequences (works both for genes and proteins) using precomputed eggNOG-based orthology entries. Mammalian (maNOG) database was used.
+**EggNOGmapper** is a tool for fast functional annotation of already predicted sequences (works both for genes and proteins) using precomputed eggNOG-based orthology entries. Mammalian (maNOG) database was used. Annotation file is available _here_.
 
 _- What types of features are detected by the software? Which ones are more reliable_
 _a priori?_
