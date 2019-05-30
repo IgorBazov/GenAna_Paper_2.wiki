@@ -17,6 +17,8 @@ _- What intermediate steps generate informative output about the assembly?_
 
 _- How many contigs do you expect? How many do you obtain?_
 
+12 521
+
 _- What is the difference between a ‘contig’ and a ‘unitig’?_
 
 _- What is the difference between a ‘contig’ and a ‘scaffold’?_
