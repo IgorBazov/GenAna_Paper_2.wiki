@@ -38,7 +38,4 @@ _would you tackle that problem?_
 
 _- How can you evaluate the quality of the obtained functional annotation?_
 
-
-
-_- How comparable are the results obtained from two different structural annotation_
-_softwares?_
+Based on E-value and number of times a gene was detected by different predictors.
