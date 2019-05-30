@@ -6,7 +6,7 @@ TopHat output is a BAM file which is a the binary version of a SAM file, a tab-d
 
 For 85% of genes expression levels above 0 were detected in tissue and dev. stages under study.
 
-Differential expression was found for three genes exceeding p adj value < 0.05. All genes were expressed at lower level in forelimb compared to hinflimb.
+Differential expression was found for three genes exceeding p adj value < 0.05. All these genes were expressed at lower level in forelimb compared to hinflimb.
 
 ![fqc](https://raw.githubusercontent.com/IgorBazov/GenAna_Paper_2/master/images/f1_noscale.jpg)
 
@@ -22,7 +22,7 @@ Differentially expressed genes
 
 ![fqc](https://raw.githubusercontent.com/IgorBazov/GenAna_Paper_2/master/images/f2_hm_20_50.png)
 
-**Figure 5**. Gene-wise and tissue-wise hierarchical clustering heatmap of 30 selected genes incl. three differentially expressed genes.
+**Figure 5**. Gene-wise and tissue/stage-wise hierarchical clustering heatmap of 30 selected genes incl. three differentially expressed genes.
 
 The _Pitx1 _ gene is most significantly downregulated in the forelimb and is replicated as compared to the original paper: 
 …the genes differentially expressed in forelimb and hindlimb involved in DNA binding and transcriptional regulation included Hoxd10, Hoxd11, Meis2, **Pitx1**, Tbx4 and Tbx5 … (_Eckalbar et al., Nat Genet 2016_).
