@@ -3,7 +3,7 @@
 **Maker2** is structural annotation pipeline, designed for both eukaryotic and
 prokaryotic genomes. 
 
-The M. natalensis genome was annotated using the Maker2 pipeline. Repetitive regions were soft-masked using RepeatMasker. A transcriptome assembly was used to annotate genes. Ab initio gene prediction was performed by SNAP, which was trained on the earlier annotation, and AUGUSTUS, which was run using human optimization. A detailed descrpition is given in [07_maker2_pipeline.txt](code/07_maker2_pipeline.txt).
+The M. natalensis genome was annotated using the Maker2 pipeline. Repetitive regions were soft-masked using RepeatMasker. A transcriptome assembly was used to annotate genes. Ab initio gene prediction was performed by SNAP, which was trained on the earlier annotation, and AUGUSTUS, which was run using human optimization. A detailed descrpition is given in [07_maker2_pipeline.txt](https://github.com/IgorBazov/GenAna_Paper_2/blob/master/code/07_maker2_pipeline.txt).
 
 107 protein sequences were retrieved.
 
