@@ -20,6 +20,7 @@ Differentially expressed genes
 |augustus_gene.15.0 |	-5.5	|0.003|	
 |snap_gene.13.7|	-3.3|	0.007|
 
+
 ![fqc](https://raw.githubusercontent.com/IgorBazov/GenAna_Paper_2/master/images/f2_hm_20_50.png)
 
 **Figure 5**. Gene-wise and tissue/stage-wise hierarchical clustering heatmap of 30 selected genes incl. three differentially expressed genes.
