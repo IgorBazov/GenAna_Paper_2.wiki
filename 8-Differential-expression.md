@@ -24,7 +24,7 @@ Differentially expressed genes
 
 **Figure 5**. Gene-wise and tissue/stage-wise hierarchical clustering heatmap of 30 selected genes incl. three differentially expressed genes.
 
-The _Pitx1 _ gene is most significantly downregulated in the forelimb and is replicated as compared to the original paper: 
+The _Pitx1_ gene is most significantly downregulated in the forelimb and is replicated as compared to the original paper: 
 …the genes differentially expressed in forelimb and hindlimb involved in DNA binding and transcriptional regulation included Hoxd10, Hoxd11, Meis2, **Pitx1**, Tbx4 and Tbx5 … (_Eckalbar et al., Nat Genet 2016_).
 
 This a reasonable biological finding because PITX1 protein that plays a critical role in development of the lower limbs. The PITX1 protein is found primarily in the developing legs and feet. The protein acts as a sequence-specific TF to regulate the activity of genes to direct the shape and structure of tissues in the lower limbs, including the bones, muscles, and tendons) (_https://ghr.nlm.nih.gov/gene/PITX1_).
