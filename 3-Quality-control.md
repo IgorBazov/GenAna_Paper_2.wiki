@@ -14,10 +14,10 @@ sel3_SRR1719266.1: 19828 discarded in sel3_SRR1719266.1FP and 167803 in sel3_SRR
 sel3_SRR1719266.2: 19828 discarded in sel3_SRR1719266.2FP and 180610 in sel3_SRR1719266.2FU. In total 165258 of 182848 (90.4%) are retained.
 
 ![fqc](https://raw.githubusercontent.com/IgorBazov/GenAna_Paper_2/master/images/fqc_rna_raw.png)
-Figure 1. Per base quality graph before trimming for raw RNA-seq data (sel3_SRR1719266.2.fastq.gz)
+**Figure 1.** Per base quality graph before trimming for raw RNA-seq data (sel3_SRR1719266.2.fastq.gz)
 
 ![fqc](https://raw.githubusercontent.com/IgorBazov/GenAna_Paper_2/master/images/fqc_rna_trim.png)
-Figure 2. Per base quality graph after trimming for RNA-seq data (sel3_SRR1719266.2FP.fastq.gz)
+**Figure 2.** Per base quality graph after trimming for RNA-seq data (sel3_SRR1719266.2FP.fastq.gz)
 
 - How is the quality of your data after trimming?
 
